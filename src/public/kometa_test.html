@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <!-- npm run runDevServer -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Название вкладки -->
+    <title>Мифологическая Викторина</title>
+    <!-- Подключаем CSS -->
+    <link rel="stylesheet" type="text/css" href="style_test.css">
+    <link rel="stylesheet" type="text/css" href="style_navigation.css">
+</head>
+
+<body>
+    <!-- Навигация -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="kometa_myth.html" class="logo">Мифо<span>педия</span></a>
+                <nav>
+                    <ul>
+                        <li><a href="klok_bogi.html">Боги</a></li>
+                        <li><a href="klok_essence.html">Существа</a></li>
+                        <li><a href="kometa_blog.html">Блог</a></li>
+                        <li><a href="kometa_mythology.html">Мифология</a></li>
+                    </ul>
+                </nav>
+                <div class="search-bar">
+                    <input type="text" id="search-input" placeholder="Поиск">
+                    <button id="search-button">Найти</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Уведомление о поиске -->
+    <div class="search-notification" id="search-notification">
+        <div id="search-message">Результаты поиска:</div>
+        <div class="search-results" id="search-results"></div>
+    </div>
+
+    <!-- Основной контент игры -->
+    <main class="game-container">
+        <div class="container">
+            <!-- Экран приветствия -->
+            <div class="game-screen welcome-screen active" id="welcomeScreen">
+                <h1>Мифологическая Викторина</h1>
+                <p>Проверьте свои знания о богах, героях и мифических существах разных культур!</p>
+
+                <div class="mythology-select">
+                    <div class="mythology-option" data-mythology="all">Все мифологии</div>
+                    <div class="mythology-option" data-mythology="greek">Греческая</div>
+                    <div class="mythology-option" data-mythology="norse">Скандинавская</div>
+                    <div class="mythology-option" data-mythology="egyptian">Египетская</div>
+                    <div class="mythology-option" data-mythology="slavic">Славянская</div>
+                </div>
+
+                <button class="btn" id="startBtn">Начать викторину</button>
+            </div>
+
+            <!-- Экран игры -->
+            <div class="game-screen" id="gameScreen">
+                <div class="game-header">
+                    <div class="question-counter" id="questionCounter">Вопрос 1/10</div>
+                    <div class="score" id="score">Счёт: 0</div>
+                </div>
+
+                <div class="question-text" id="questionText"></div>
+
+                <div class="answers-container" id="answersContainer">
+                    <!-- Варианты ответов добавлены через JavaScript -->
+                </div>
+
+                <div class="feedback" id="feedback"></div>
+
+                <button class="btn next-btn" id="nextBtn">Следующий вопрос</button>
+            </div>
+
+            <!-- Экран результатов -->
+            <div class="game-screen results-screen" id="resultsScreen">
+                <h2>Викторина завершена!</h2>
+                <div class="final-score" id="finalScore">0/10</div>
+                <div class="score-message" id="scoreMessage"></div>
+                <div class="mythology-badge" id="mythologyBadge"></div>
+                <button class="btn" id="restartBtn">Играть снова</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Нижняя часть -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Мифопедия</h3>
+                    <p>Исследуйте богов, героев и мифических существ из разных культур вместе с нами.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Мифология</h3>
+                    <ul>
+                        <li><a href="kometa_greece.html">Греческая</a></li>
+                        <li><a href="kometa_viking.html">Скандинавская</a></li>
+                        <li><a href="kometa_egypit.html">Египетская</a></li>
+                        <li><a href="kometa_slav.html">Славянская</a></li>
+                        <li><a href="kometa_jopan.html">Японская</a></li>
+                        <li><a href="kometa_china.html">Китайская</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Ресурсы</h3>
+                    <ul>
+                        <li><a href="kometa_blog.html">Блог</a></li>
+                        <li><a href="#">Энциклопедия</a></li>
+                        <li><a href="#">Галерея</a></li>
+                        <li><a href="#">Карта сайта</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>О нас</h3>
+                    <ul>
+                        <li><a href="kometa_contacts.html">Контакты</a></li>
+                        <li><a href="kometa_politika.html">Политика конфиденциальности</a></li>
+                        <li><a href="kometa_pravila.html">Условия использования</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2025 Мифопедия. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключаем JS -->
+    <script src="script_test.js"></script>
+    <script src="script_japan.js"></script>
+</body>
+
+</html>
